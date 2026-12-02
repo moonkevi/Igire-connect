@@ -1,0 +1,36 @@
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 7%;
+  background-color:#E7EFE9;
+}
+
+.navbar-logo img {
+ width: 150px;
+  height: 55px;
+  object-fit: contain;
+}
+
+.navbar-links {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+
+.navbar-links a {
+  color:  #17452D;
+  text-decoration: none;
+  font-size: 15px;
+}
+
+
+
+.navbar-access a{
+  color:#FFFFFF ;
+  text-decoration: none;
+   background-color: #17452D;
+  padding: 10px 22px;
+  border-radius: 5px;
+}
