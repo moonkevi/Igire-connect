@@ -4,7 +4,15 @@
   justify-content: space-between;
   align-items: center;
   padding: 20px 7%;
-  background-color:#E7EFE9;
+  background-color: rgba(231, 239, 233, 0.75);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  width: 100%;
+  box-sizing: border-box;
 }
 
 .navbar-logo img {
